@@ -1,8 +1,9 @@
-
 # Tavant Technical Interview – Short Q&A
 
-**Role:** Forward Deployed Engineer (FDE) / Technical Architect  
-**Date:** December 30, 2026  
+**Role:** Forward Deployed Engineer (FDE) / Technical Architect
+
+**Date:** December 30, 2026
+
 **Duration:** Approximately 54 minutes
 
 I reviewed your complete interview transcript and summarized your spoken answers below, excluding the AI-generated suggestions.
@@ -90,10 +91,8 @@ const values = new Map([
     ["P", 40],
     ["R", 30],
 ]);
-
 const sortValues = [...values.entries()]
     .sort((a, b) => a[1] - b[1]);
-
 for (const [key, value] of sortValues) {
     console.log(`${key} - ${value}`);
 }
